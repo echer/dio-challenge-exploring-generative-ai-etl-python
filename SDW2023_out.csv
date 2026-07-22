@@ -1,0 +1,4 @@
+id,name,account_id,account_number,account_agency,account_balance,account_limit,card_id,card_number,card_limit,news_icon,news_description
+4,Pyterson,7,00001-1,1,0.0,500.0,4,**** **** **** 1111,1000.0,https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg,"Pyterson, invista hoje para construir um futuro financeiro mais tranquilo."
+5,Pip,8,00002-2,1,0.0,500.0,5,**** **** **** 2222,1000.0,https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg,"Pip, invista hoje para construir um futuro financeiro mais tranquilo."
+6,Pep,9,00003-3,1,0.0,500.0,6,**** **** **** 3333,1000.0,https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg,"Pep, invista hoje para construir um futuro financeiro mais tranquilo."
